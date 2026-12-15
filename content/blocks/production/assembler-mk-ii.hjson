@@ -1,189 +1,182 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Assembler MK II",
-
-    size: 3,
-    health: 900,
-
-    menu: "Simple",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Assembler MK II"
+    category: "crafting"
+    size: 3
+    health: 900
+    jsonRecipes: [
         {
+            name: "assembler-mk-ii-electronic-circuit"
+            localizedName: "Electronic Circuit"
+            craftTime: 110
             input: {
-"items": [
-                "copper/2",
-                "project-b-silver/1",
-                "lead/1",
-],
-"power": 5
-            },
-            output: "project-b-electronic-circuit/1",
-            craftTime: 110 
-        },
-        {
-            input: {
-"items": [
-                "project-b-electronic-circuit/1",
-                "project-b-gold-oxide/3",
-                "project-b-silver/1",
-]
-"power": 5
+                items: ["copper/2", "project-b-silver/1", "lead/1"]
+                power: 5
             }
-            output: "project-b-advanced-electronic-circuit/1",
-            craftTime: 190 
-        },
-        {
-            input: {
-"items": [
-                "copper/3",
-                "project-b-silver/2",
-                "lead/1",
-]
-"power": 5
+            output: {
+                items: ["project-b-electronic-circuit/1"]
             }
-            output: "project-b-electro-magnet/1",
-            craftTime: 80 
-        },
+            alwaysUnlocked: true
+        }
         {
+            name: "assembler-mk-ii-advanced-electronic-circuit"
+            localizedName: "Advanced Electronic Circuit"
+            craftTime: 190
             input: {
-"items": [
-                "project-b-silver/3",
-                "lead/1",
-                "project-b-cadmium/1",
-]
-"power": 5
+                items: ["project-b-electronic-circuit/1", "project-b-gold-oxide/3", "project-b-silver/1"]
+                power: 5
             }
-            output: "project-b-engine/1",
-            craftTime: 140 
-        },
-        {
-            input: {
-"items": [
-                "copper/3",
-                "project-b-magnetite/1",
-                "lead/2",
-]
-"power": 5
+            output: {
+                items: ["project-b-advanced-electronic-circuit/1"]
             }
-            output: "project-b-alternator/1",
-            craftTime: 190 
-        },
+            alwaysUnlocked: true
+        }
         {
+            name: "assembler-mk-ii-electro-magnet"
+            localizedName: "Electro Magnet"
+            craftTime: 80
             input: {
-"items": [
-                "project-b-magnetite/2",
-                "project-b-electro-magnet/1",
-                "project-b-silver/3",
-],
-"fluids": [
-                "project-b-lubricant/0.1",
-],
-"power": 5
+                items: ["copper/3", "project-b-silver/2", "lead/1"]
+                power: 5
             }
-            output: "project-b-electric-engine/1",
-            craftTime: 190 
-        },
-        {
-            input: {
-"items": [
-                "project-b-gold-oxide/3",
-                "project-b-advanced-electronic-circuit/1",
-                "project-b-plastic/1",
-]
-"power": 5
+            output: {
+                items: ["project-b-electro-magnet/1"]
             }
-            output: "project-b-micro-chip/2",
-            craftTime: 300 
-        },
+            alwaysUnlocked: true
+        }
         {
+            name: "assembler-mk-ii-engine"
+            localizedName: "Engine"
+            craftTime: 140
             input: {
-"items": [
-                "project-b-cadmium/3",
-                "silicon/1",
-                "project-b-engine/1",
-                "project-b-silver/2",
-                "project-b-micro-chip/2",
-],
-"fluids": [
-                "project-b-lubricant/0.1",
-],
-"power": 5
+                items: ["project-b-silver/3", "lead/1", "project-b-cadmium/1"]
+                power: 5
             }
-            output: "project-b-jet-turbine/1",
-            craftTime: 260 
-        },
-        {
-            input: {
-"items": [
-                "project-b-electronic-circuit/3",
-                "graphite/1",
-                "project-b-advanced-electronic-circuit/1",
-                "project-b-micro-chip/2",
-],
-"fluids": [
-                "project-b-sulfur-acid/0.1",
-],
-"power": 5
+            output: {
+                items: ["project-b-engine/1"]
             }
-            output: "project-b-processor/1",
-            craftTime: 350 
-        },
+            alwaysUnlocked: true
+        }
         {
+            name: "assembler-mk-ii-alternator"
+            localizedName: "Alternator"
+            craftTime: 190
             input: {
-"items": [
-                "lead/4",
-                "metaglass/1",
-],
-"power": 5
-            },
-            output: "project-b-barrel/1",
-            craftTime: 60 
-        },
+                items: ["copper/3", "project-b-magnetite/1", "lead/2"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-alternator/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "assembler-mk-ii-electric-engine"
+            localizedName: "Electric Engine"
+            craftTime: 190
             input: {
-"items": [
-                "project-b-cadmium/1",
-                "project-b-silver/2",
-                "graphite/3",
-],
-"power": 5
-            },
-            output: "project-b-graphite-electrode/1",
-            craftTime: 180 
-        },
+                items: ["project-b-magnetite/2", "project-b-electro-magnet/1", "project-b-silver/3"]
+                liquids: ["project-b-lubricant/0.1"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-electric-engine/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "assembler-mk-ii-micro-chip"
+            localizedName: "Micro Chip"
+            craftTime: 300
             input: {
-"items": [
-                "metaglass/5",
-                "lead/5",
-                "project-b-cadmium/5",
-],
-"power": 5
-            },
-            output: "project-b-mining-pipe/1",
-            craftTime: 260 
-        },
+                items: ["project-b-gold-oxide/3", "project-b-advanced-electronic-circuit/1", "project-b-plastic/1"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-micro-chip/2"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "assembler-mk-ii-jet-turbine"
+            localizedName: "Jet Turbine"
+            craftTime: 260
             input: {
-"items": [
-                "coal/10",
-                "phase-fabric/4",
-                "project-b-plastic/5",
-],
-"power": 5
-            },
-            output: "project-b-heat-shield/1",
-            craftTime: 260 
-        },
-    ],
-
-    requirements: [
-        "silver/30",
-        "lead/150",
-        "clay-brick/150",
-        "electric-engine/4",
-        "electronic-circuit/10",
-        "advanced-electronic-circuit/6",
-        "copper/80"
-    ],
+                items: ["project-b-cadmium/3", "silicon/1", "project-b-engine/1", "project-b-silver/2", "project-b-micro-chip/2"]
+                liquids: ["project-b-lubricant/0.1"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-jet-turbine/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "assembler-mk-ii-processor"
+            localizedName: "Processor"
+            craftTime: 350
+            input: {
+                items: ["project-b-electronic-circuit/3", "graphite/1", "project-b-advanced-electronic-circuit/1", "project-b-micro-chip/2"]
+                liquids: ["project-b-sulfur-acid/0.1"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-processor/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "assembler-mk-ii-barrel"
+            localizedName: "Barrel"
+            craftTime: 60
+            input: {
+                items: ["lead/4", "metaglass/1"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-barrel/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "assembler-mk-ii-graphite-electrode"
+            localizedName: "Graphite Electrode"
+            craftTime: 180
+            input: {
+                items: ["project-b-cadmium/1", "project-b-silver/2", "graphite/3"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-graphite-electrode/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "assembler-mk-ii-mining-pipe"
+            localizedName: "Mining Pipe"
+            craftTime: 260
+            input: {
+                items: ["metaglass/5", "lead/5", "project-b-cadmium/5"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-mining-pipe/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "assembler-mk-ii-heat-shield"
+            localizedName: "Heat Shield"
+            craftTime: 260
+            input: {
+                items: ["coal/10", "phase-fabric/4", "project-b-plastic/5"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-heat-shield/1"]
+            }
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["silver/30", "lead/150", "clay-brick/150", "electric-engine/4", "electronic-circuit/10", "advanced-electronic-circuit/6", "copper/80"]
 }

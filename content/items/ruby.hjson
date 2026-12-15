@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Ruby",
-	description": ".",
 	cost: 3.0,
 	color: "ff0000"
 }

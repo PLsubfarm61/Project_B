@@ -1,67 +1,59 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Electric Kiln",
-    updateEffect: "ventSteam",
-    updateEffectChance: "0.02",
-    rotate: true,
-    rotateDraw: false,
-    fluidOutputDirections: [1,2,3,4],
-
-    size: 3,
-    health: 240,
-
-    menu: "Detailed",
-    recipes: [
-{
-input: {
-"items": [
-                "project-b-clay/5",
-                "project-b-gravel/2",
-],
-"fluids": [
-                "water/0.1",
-],
-"power": 10,
-            },
-            output: "project-b-clay-brick/2",
-            craftTime: 200 
-        },
-{
-input: {
-"items": [
-],
-"fluids": [
-                "project-b-liquid-concrete/0.1",
-],
-"power": 10,
-            },
-            output: "project-b-concrete-brick/3",
-            craftTime: 200 
-        },
+    type: "MultiCrafter"
+    name: "Electric Kiln"
+    category: "crafting"
+    size: 3
+    health: 240
+    liquidCapacity: 20
+    rotate: true
+    liquidOutputDirections: [1, 2, 3, 0]
+    jsonRecipes: [
         {
+            name: "electric-kiln1-clay-brick"
+            localizedName: "Clay Brick"
+            craftTime: 200
             input: {
-"fluids": [
-                "project-b-sea-water/0.5",
-],
-"power": 5.5
-},
+                items: ["project-b-clay/5", "project-b-gravel/2"]
+                liquids: ["water/0.1"]
+                power: 10
+            }
             output: {
-            "fluids": [
-                "water/0.3",
-                "project-b-brine/0.2",
-            ],
-            },
-            craftTime: 80 
-        },
-],
-
-    requirements: [
-        "copper/50",
-        "cadmium/40",
-        "graphite/30",
-        "electronic-circuit/5",
-        "advanced-electronic-circuit/2",
-        "concrete-brick/20",
-    ],
+                items: ["project-b-clay-brick/2"]
+            }
+            updateEffect: "ventSteam"
+            updateEffectChance: 0.02
+            alwaysUnlocked: true
+        }
+        {
+            name: "electric-kiln1-concrete-brick"
+            localizedName: "Concrete Brick"
+            craftTime: 200
+            input: {
+                liquids: ["project-b-liquid-concrete/0.1"]
+                power: 10
+            }
+            output: {
+                items: ["project-b-concrete-brick/3"]
+            }
+            updateEffect: "ventSteam"
+            updateEffectChance: 0.02
+            alwaysUnlocked: true
+        }
+        {
+            name: "electric-kiln1-water"
+            localizedName: "Water"
+            craftTime: 80
+            input: {
+                liquids: ["project-b-sea-water/0.5"]
+                power: 5.5
+            }
+            output: {
+                liquids: ["water/0.3", "project-b-brine/0.2"]
+            }
+            updateEffect: "ventSteam"
+            updateEffectChance: 0.02
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["copper/50", "cadmium/40", "graphite/30", "electronic-circuit/5", "advanced-electronic-circuit/2", "concrete-brick/20"]
 }

@@ -117,8 +117,6 @@ atmosphereColor: aa90e3ff
 iconColor: 618468
 # Another self-explanatory field...
 hasAtmosphere: false
-# Whether simulate waves when off-planet.
-allowWaveSimulation: true
 # Whether allow to land on procedurally generated sectors at all. False = only presets are available.
 allowLaunchToNumbered: true
 # Whether sectors are reset when a player loses them.
@@ -137,11 +135,5 @@ solarSystem: neutron-p20-a
 # In the current version, only 1 entry is applicable if you decide to use modded accelerators.
 # Probably useless since the Interplanetary Accelerator is hidden and not working.
 launchCandidates: []
-# Items not available in this planet. Commented out because itemWhitelist is used instead as seen below.
-#hiddenItems: [
-#  graphite, plastanium, phase-fabric
-#]
-# Only items available in this planet. Recommended over hiddenItems.
-itemWhitelist: [
-  copper, lead, beryllium, graphite, titanium
-]
+# NOTE (v8): Planet.itemWhitelist / hiddenItems and allowWaveSimulation no longer exist in build 160, so they were removed.
+# Previously restricted to: copper, lead, beryllium, graphite, titanium

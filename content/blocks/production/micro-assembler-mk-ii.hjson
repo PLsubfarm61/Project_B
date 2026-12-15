@@ -1,117 +1,103 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Micro Assembler MK II",
-
-    size: 3,
-    health: 900,
-
-    menu: "Simple",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Micro Assembler MK II"
+    category: "crafting"
+    size: 3
+    health: 900
+    jsonRecipes: [
         {
+            name: "micro-assembler-mk-ii-electronic-circuit"
+            localizedName: "Electronic Circuit"
+            craftTime: 30
             input: {
-"items": [
-                "copper/2",
-                "project-b-silver/1",
-                "lead/1",
-],
-"power": 5
-            },
-            output: "project-b-electronic-circuit/1",
-            craftTime: 30 
-        },
-        {
-            input: {
-"items": [
-                "project-b-electronic-circuit/1",
-                "project-b-gold-oxide/3",
-                "project-b-silver/1",
-]
-"power": 5
+                items: ["copper/2", "project-b-silver/1", "lead/1"]
+                power: 5
             }
-            output: "project-b-advanced-electronic-circuit/1",
-            craftTime: 80 
-        },
-        {
-            input: {
-"items": [
-                "project-b-gold-oxide/3",
-                "project-b-advanced-electronic-circuit/1",
-                "project-b-plastic/1",
-]
-"power": 5
+            output: {
+                items: ["project-b-electronic-circuit/1"]
             }
-            output: "project-b-micro-chip/2",
-            craftTime: 120 
-        },
+            alwaysUnlocked: true
+        }
         {
+            name: "micro-assembler-mk-ii-advanced-electronic-circuit"
+            localizedName: "Advanced Electronic Circuit"
+            craftTime: 80
             input: {
-"items": [
-                "project-b-electronic-circuit/3",
-                "graphite/1",
-                "project-b-advanced-electronic-circuit/1",
-                "project-b-micro-chip/2",
-],
-"fluids": [
-                "project-b-sulfur-acid/0.1",
-],
-"power": 5
+                items: ["project-b-electronic-circuit/1", "project-b-gold-oxide/3", "project-b-silver/1"]
+                power: 5
             }
-            output: "project-b-processor/1",
-            craftTime: 170 
-        },
+            output: {
+                items: ["project-b-advanced-electronic-circuit/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "micro-assembler-mk-ii-micro-chip"
+            localizedName: "Micro Chip"
+            craftTime: 120
             input: {
-"items": [
-                "project-b-duralumin/2",
-                "titanium/1",
-                "project-b-micro-chip/2",
-                "project-b-gold-oxide/2",
-],
-"power": 5
+                items: ["project-b-gold-oxide/3", "project-b-advanced-electronic-circuit/1", "project-b-plastic/1"]
+                power: 5
             }
-            output: "project-b-powerful-electronic-circuit/1",
-            craftTime: 240 
-        },
+            output: {
+                items: ["project-b-micro-chip/2"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "micro-assembler-mk-ii-processor"
+            localizedName: "Processor"
+            craftTime: 170
             input: {
-"items": [
-                "project-b-hypronite/1",
-                "project-b-diamond/1",
-                "project-b-advanced-electronic-circuit/1",
-                "project-b-micro-chip/4",
-],
-"power": 5
+                items: ["project-b-electronic-circuit/3", "graphite/1", "project-b-advanced-electronic-circuit/1", "project-b-micro-chip/2"]
+                liquids: ["project-b-sulfur-acid/0.1"]
+                power: 5
             }
-            output: "project-b-fast-electronic-circuit/1",
-            craftTime: 300 
-        },
+            output: {
+                items: ["project-b-processor/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "micro-assembler-mk-ii-powerful-electronic-circuit"
+            localizedName: "Powerful Electronic Circuit"
+            craftTime: 240
             input: {
-"items": [
-                "project-b-wymritlium/1",
-                "project-b-superconductor/2",
-                "project-b-processor/1",
-                "project-b-fast-electronic-circuit/2",
-                "project-b-micro-chip/4",
-],
-"fluids": [
-                "project-b-hixybutkspium-acid/0.05",
-],
-"power": 5
+                items: ["project-b-duralumin/2", "titanium/1", "project-b-micro-chip/2", "project-b-gold-oxide/2"]
+                power: 5
             }
-            output: "project-b-quantum-processor/1",
-            craftTime: 400 
-        },
-    ],
-
-    requirements: [
-        "silver/30",
-        "alloy/150",
-        "concrete-brick/150",
-        "electric-engine/10",
-        "processor/3",
-        "advanced-electronic-circuit/20",
-        "gold/40"
-    ],
+            output: {
+                items: ["project-b-powerful-electronic-circuit/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "micro-assembler-mk-ii-fast-electronic-circuit"
+            localizedName: "Fast Electronic Circuit"
+            craftTime: 300
+            input: {
+                items: ["project-b-hypronite/1", "project-b-diamond/1", "project-b-advanced-electronic-circuit/1", "project-b-micro-chip/4"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-fast-electronic-circuit/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "micro-assembler-mk-ii-quantum-processor"
+            localizedName: "Quantum Processor"
+            craftTime: 400
+            input: {
+                items: ["project-b-wymritlium/1", "project-b-superconductor/2", "project-b-processor/1", "project-b-fast-electronic-circuit/2", "project-b-micro-chip/4"]
+                liquids: ["project-b-hixybutkspium-acid/0.05"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-quantum-processor/1"]
+            }
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["silver/30", "alloy/150", "concrete-brick/150", "electric-engine/10", "processor/3", "advanced-electronic-circuit/20", "gold/40"]
 }

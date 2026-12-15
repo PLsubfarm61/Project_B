@@ -1,42 +1,39 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Electric Boiler",
-    craftEffect: "ventSteam",
-
-    size: 3,
-    health: 900,
-
-    menu: "transform",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Electric Boiler"
+    category: "crafting"
+    size: 3
+    health: 900
+    liquidCapacity: 40
+    jsonRecipes: [
         {
+            name: "electric-boiler-hot-oil"
+            localizedName: "Hot Oil"
+            craftTime: 80
             input: {
-"fluids": [
-                "oil/0.9"
-]
-"power": 5.5
-            },
-            output: "project-b-hot-oil/0.9",
-            craftTime: 80 
-        },
-        {
-            input: {
-"fluids": [
-                "water/0.9"
-]
-"power": 5.5
+                liquids: ["oil/0.9"]
+                power: 5.5
             }
-            output: "project-b-steam/0.9",
-            craftTime: 80 
+            output: {
+                liquids: ["project-b-hot-oil/0.9"]
+            }
+            craftEffect: "ventSteam"
+            alwaysUnlocked: true
         }
-    ],
-
-    requirements: [
-        "lead/100",
-        "metaglass/50",
-        "electronic-circuit/5",
-        "cadmium/50",
-        "silicon/30",
-        "copper/50"
-    ],
+        {
+            name: "electric-boiler-steam"
+            localizedName: "Steam"
+            craftTime: 80
+            input: {
+                liquids: ["water/0.9"]
+                power: 5.5
+            }
+            output: {
+                liquids: ["project-b-steam/0.9"]
+            }
+            craftEffect: "ventSteam"
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["lead/100", "metaglass/50", "electronic-circuit/5", "cadmium/50", "silicon/30", "copper/50"]
 }

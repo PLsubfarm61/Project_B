@@ -1,53 +1,37 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "power",
-    name: "Heat Exchanger",
-    hasLiquids: "true",
-    rotate: true,
-    rotateDraw: false,
-    fluidOutputDirections: [1,2,3,4],
-
-    size: 2,
-    health: 900,
-
-    menu: Transform",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Heat Exchanger"
+    category: "power"
+    size: 2
+    health: 900
+    liquidCapacity: 20
+    rotate: true
+    liquidOutputDirections: [1, 2, 3, 0]
+    jsonRecipes: [
         {
+            name: "heat-exchanger-steam-su"
+            localizedName: "Steam Su"
+            craftTime: 100
             input: {
-"fluids": [
-                "water/0.4",
-                "project-b-hot-liquid-sodium/0.3",
-],
-            },
+                liquids: ["water/0.4", "project-b-hot-liquid-sodium/0.3"]
+            }
             output: {
-    "fluids": [
-            "project-b-steam-su/0.4",
-            "project-b-liquid-sodium/0.3",
-    ],
-            },
-            craftTime: 100 
-        },
+                liquids: ["project-b-steam-su/0.4", "project-b-liquid-sodium/0.3"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "heat-exchanger-steam-hi"
+            localizedName: "Steam Hi"
+            craftTime: 100
             input: {
-"fluids": [
-                "water/0.4",
-                "project-b-hot-helium/0.3",
-],
-            },
+                liquids: ["water/0.4", "project-b-hot-helium/0.3"]
+            }
             output: {
-    "fluids": [
-            "project-b-steam-hi/0.4",
-            "project-b-helium/0.3",
-    ],
-            },
-            craftTime: 100 
-        },
-    ],
-
-    requirements: [
-        "concrete-brick/40",
-        "silver/50",
-        "metaglass/20",
-        "copper/20",
-    ],
+                liquids: ["project-b-steam-hi/0.4", "project-b-helium/0.3"]
+            }
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["concrete-brick/40", "silver/50", "metaglass/20", "copper/20"]
 }

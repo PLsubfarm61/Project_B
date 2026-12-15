@@ -1,59 +1,63 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Atmosphere Collector",
-    craftEffect: "drillSteam",
-
-    size: 3,
-    health: 900,
-
-    menu: "Simple",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Atmosphere Collector"
+    category: "crafting"
+    size: 3
+    health: 900
+    liquidCapacity: 30
+    jsonRecipes: [
         {
+            name: "atmosphere-collector-oxygen"
+            localizedName: "Oxygen"
+            craftTime: 100
             input: {
-"items": [
-],
-"power": 4
-            },
-            output: "project-b-oxygen/0.4",
-            craftTime: 100 
-        },
+                power: 4
+            }
+            output: {
+                liquids: ["project-b-oxygen/0.4"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
         {
+            name: "atmosphere-collector-hydrogen"
+            localizedName: "Hydrogen"
+            craftTime: 100
             input: {
-"items": [
-],
-"power": 4
-            },
-            output: "project-b-hydrogen2/0.1",
-            craftTime: 100 
-        },
+                power: 4
+            }
+            output: {
+                liquids: ["project-b-hydrogen2/0.1"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
         {
+            name: "atmosphere-collector-nitrogen"
+            localizedName: "Nitrogen"
+            craftTime: 100
             input: {
-"items": [
-],
-"power": 4
-            },
-            output: "project-b-nitrogen1/0.7",
-            craftTime: 100 
-        },
+                power: 4
+            }
+            output: {
+                liquids: ["project-b-nitrogen1/0.7"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
         {
+            name: "atmosphere-collector-carbon-dioxide"
+            localizedName: "Carbon Dioxide"
+            craftTime: 100
             input: {
-"items": [
-],
-"power": 4
-            },
-            output: "project-b-carbon-dioxide/0.2",
-            craftTime: 100 
-        },
-
-
-    ],
-
-    requirements: [
-        "lead/40",
-        "silver/100",
-        "metaglass/40",
-        "electronic-circuit/2",
-        "electric-engine/10"
-    ],
+                power: 4
+            }
+            output: {
+                liquids: ["project-b-carbon-dioxide/0.2"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["lead/40", "silver/100", "metaglass/40", "electronic-circuit/2", "electric-engine/10"]
 }

@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Quantum Processor",
-	description": ".",
 	cost: 3.0,
-	color: "d77d51"
+	color: "81aeff"
 }

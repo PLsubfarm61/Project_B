@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Barrel (SA)",
-	description": ".",
 	cost: 3.0,
 	color: "feeb2c"
 }

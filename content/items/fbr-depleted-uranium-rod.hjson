@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "[FBR] Depleleted Uranium Rod",
-	description": ".",
 	cost: 3.0,
 	color: "246810"
 }

@@ -1,85 +1,56 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "power",
-    name: "Nuclear Reactor",
-
-    size: 12,
-    health: 900,
-
-    menu: "Detailed",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Nuclear Reactor"
+    category: "power"
+    size: 12
+    health: 900
+    liquidCapacity: 100
+    jsonRecipes: [
         {
+            name: "nuclear-reactor-depleted-uranium-fuel-rod"
+            localizedName: "Depleted Uranium Fuel Rod"
+            craftTime: 120
             input: {
-"items": [
-                "project-b-uranium-fuel-rod/2",
-],
-"fluids": [
-                "water/0.9",
-],
-"power": 5
-            },
-            output: { 
-"items": [
-                "project-b-depleted-uranium-fuel-rod/2",
-],
-"fluids": [
-                "project-b-steam-hi/0.9",
-],
-},
-            craftTime: 120 
-        },
+                items: ["project-b-uranium-fuel-rod/2"]
+                liquids: ["water/0.9"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-depleted-uranium-fuel-rod/2"]
+                liquids: ["project-b-steam-hi/0.9"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "nuclear-reactor-depleted-mox-fuel-rod"
+            localizedName: "Depleted MOX Fuel Rod"
+            craftTime: 120
             input: {
-"items": [
-                "project-b-mox-fuel-rod/2",
-],
-"fluids": [
-                "water/1.5",
-],
-"power": 5
-            },
-            output: { 
-"items": [
-                "project-b-depleted-mox-fuel-rod/2",
-],
-"fluids": [
-                "project-b-steam-hi/1.5",
-],
-},
-            craftTime: 120 
-        },
+                items: ["project-b-mox-fuel-rod/2"]
+                liquids: ["water/1.5"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-depleted-mox-fuel-rod/2"]
+                liquids: ["project-b-steam-hi/1.5"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "nuclear-reactor-depleted-plutonium-fuel-rod"
+            localizedName: "Depleted Plutonium Fuel Rod"
+            craftTime: 120
             input: {
-"items": [
-                "project-b-plutonium-fuel-rod/2",
-],
-"fluids": [
-                "water/2.5",
-],
-"power": 5
-            },
-            output: { 
-"items": [
-                "project-b-depleted-plutonium-fuel-rod/2",
-],
-"fluids": [
-                "project-b-steam-hi/2.5",
-],
-},
-            craftTime: 120 
-        },
-      ],
-
-    requirements: [
-        "lead/800",
-        "graphite/550",
-        "silver/100",
-        "metaglass/1000",
-        "concrete-brick/1000"
-        "advanced-electronic-circuit/50",
-        "control-rod/150",
-        "electric-engine/20",
-        "processor/30",
-        "silicon/400"
-    ],
+                items: ["project-b-plutonium-fuel-rod/2"]
+                liquids: ["water/2.5"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-depleted-plutonium-fuel-rod/2"]
+                liquids: ["project-b-steam-hi/2.5"]
+            }
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["lead/800", "graphite/550", "silver/100", "metaglass/1000", "concrete-brick/1000", "advanced-electronic-circuit/50", "control-rod/150", "electric-engine/20", "processor/30", "silicon/400"]
 }

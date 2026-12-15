@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Asteroid Miner MK III",
-	description": ".",
 	cost: 3.0,
 	color: "999999"
 }

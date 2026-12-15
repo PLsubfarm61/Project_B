@@ -1,267 +1,277 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "distribution",
-    name: "Liquid [lime][Loader]",
-
-    size: 2,
-    health: 900,
-
-    menu: "transform",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Liquid [lime][Loader]"
+    category: "distribution"
+    size: 2
+    health: 900
+    liquidCapacity: 20
+    jsonRecipes: [
         {
+            name: "liquid-loader-barrel-sa"
+            localizedName: "Barrel (SA)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-sulfur-acid/0.3"
-],
-"power": 2
-},
-            output: "project-b-sa/1",
-            craftTime: 50 
-        },
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-sulfur-acid/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-sa/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "liquid-loader-barrel-w"
+            localizedName: "Barrel (W)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "water/0.3"
-],
-"power": 2
-},
-            output: "project-b-w/1",
-            craftTime: 50 
-        },
+                items: ["project-b-barrel/1"]
+                liquids: ["water/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-w/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "liquid-loader-barrel-o"
+            localizedName: "Barrel (O)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "oil/0.3"
-],
-"power": 2
-},
-            output: "project-b-o/1",
-            craftTime: 50 
-        },
+                items: ["project-b-barrel/1"]
+                liquids: ["oil/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-o/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "liquid-loader-barrel-cf"
+            localizedName: "Barrel (CF)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "cryofluid/0.3"
-],
-"power": 2
-},
-            output: "project-b-cf/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["cryofluid/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-cf/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-d"
+            localizedName: "Barrel (D)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-diesel/0.3"
-],
-"power": 2
-},
-            output: "project-b-d/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-diesel/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-d/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-g"
+            localizedName: "Barrel (G)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-gasoline/0.3"
-],
-"power": 2
-},
-            output: "project-b-g/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-gasoline/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-g/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-ho"
+            localizedName: "Barrel (HO)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-heavy-oil/0.3"
-],
-"power": 2
-},
-            output: "project-b-ho/1",
-            craftTime: 50 
-        },       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-heavy-oil/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-ho/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-k"
+            localizedName: "Barrel (K)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-kerosene/0.3"
-],
-"power": 2
-},
-            output: "project-b-k/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-kerosene/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-k/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-lh"
+            localizedName: "Barrel (LH)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-liquid-hydrogen/0.3"
-],
-"power": 2
-},
-            output: "project-b-lh/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-liquid-hydrogen/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-lh/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-lo"
+            localizedName: "Barrel (LO)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-liquid-oxygen/0.3"
-],
-"power": 2
-},
-            output: "project-b-lo/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-liquid-oxygen/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-lo/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-l"
+            localizedName: "Barrel (L)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-lubricant/0.3"
-],
-"power": 2
-},
-            output: "project-b-l/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-lubricant/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-l/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-ws"
+            localizedName: "Barrel (WS)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-washing-solution/0.3"
-],
-"power": 2
-},
-            output: "project-b-ws/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-washing-solution/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-ws/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-na"
+            localizedName: "Barrel (NA)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-nitric-acid/0.3"
-],
-"power": 2
-},
-            output: "project-b-na/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-nitric-acid/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-na/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-ha"
+            localizedName: "Barrel (HA)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-hixybutkspium-acid/0.3"
-],
-"power": 2
-},
-            output: "project-b-ha/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-hixybutkspium-acid/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-ha/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-sw"
+            localizedName: "Barrel (SW)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-sea-water/0.3"
-],
-"power": 2
-},
-            output: "project-b-sw/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-sea-water/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-sw/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-mo"
+            localizedName: "Barrel (MO)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-medium-oil/0.3"
-],
-"power": 2
-},
-            output: "project-b-mo/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-medium-oil/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-mo/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-lo-2"
+            localizedName: "Barrel (LO)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-light-oil/0.3"
-],
-"power": 2
-},
-            output: "project-b-lo1/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-light-oil/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-lo1/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-df"
+            localizedName: "Barrel (DF)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-drilling-fluid/0.3"
-],
-"power": 2
-},
-            output: "project-b-df/1",
-            craftTime: 50 
-        },
-       {
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-drilling-fluid/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-df/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "liquid-loader-barrel-ls"
+            localizedName: "Barrel (LS)"
+            craftTime: 50
             input: {
-"items": [
-                "project-b-barrel/1"
-],
-"fluids": [
-                "project-b-liquid-sodium/0.3"
-],
-"power": 2
-},
-            output: "project-b-ls/1",
-            craftTime: 50 
-        },
-    ],
-
-    requirements: [
-        "lead/50",
-        "metaglass/30",
-        "electronic-circuit/10",
-        "electric-engine/5",
-        "concrete-brick/20",
-        "copper/10"
-    ],
+                items: ["project-b-barrel/1"]
+                liquids: ["project-b-liquid-sodium/0.3"]
+                power: 2
+            }
+            output: {
+                items: ["project-b-ls/1"]
+            }
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["lead/50", "metaglass/30", "electronic-circuit/10", "electric-engine/5", "concrete-brick/20", "copper/10"]
 }

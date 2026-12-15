@@ -1,104 +1,100 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Rotary Kiln",
-    craftEffect: "ventSteam",
-
-    size: 4,
-    health: 240,
-
-    menu: "Detailed",
-    recipes: [
-{
-input: {
-"items": [
-                "project-b-limestone/12",
-                "coal/3",
-],
-"fluids": [
-
-],
-power: 4
-            },
-            output: "project-b-cement/7",
-            craftTime: 180 
-        },
-{
-input: {
-"items": [
-                "project-b-limestone/12",
-],
-"fluids": [
-"project-b-heavy-oil/0.1",
-],
-power: 4
-            },
-            output: "project-b-cement/7",
-            craftTime: 180 
-        },
-{
-input: {
-"items": [
-                "project-b-limestone/12",
-],
-"fluids": [
-"project-b-gasoline/0.2",
-],
-power: 4
-            },
-            output: "project-b-cement/7",
-            craftTime: 180 
-        },
-{
-input: {
-"items": [
-                "project-b-limestone/12",
-],
-"fluids": [
-"project-b-lpg-gas/0.3",
-],
-power: 4
-            },
-            output: "project-b-cement/7",
-            craftTime: 180 
-        },
-{
-input: {
-"items": [
-                "project-b-limestone/12",
-],
-"fluids": [
-"project-b-natural-gas/0.4",
-],
-power: 4
-            },
-            output: "project-b-cement/7",
-            craftTime: 180 
-        },
-    ],
-
+    type: "MultiCrafter"
+    name: "Rotary Kiln"
+    category: "crafting"
+    size: 4
+    health: 240
+    itemCapacity: 25
+    liquidCapacity: 20
     drawer: [
         {
             type: "DrawDefault"
-        },
+        }
         {
-            type: "DrawRegion",
-            suffix: "-rotator",
+            type: "DrawRegion"
+            suffix: "-rotator"
             rotateSpeed: 0.2
-        },
+        }
         {
-            type: "DrawRegion",
+            type: "DrawRegion"
             suffix: "-top"
         }
-    ],
-
-    requirements: [
-        "copper/30",
-        "clay-brick/60",
-        "cadmium/50",
-        "graphite/30",
-        "lead/100",
-        "electric-engine/4",
-        "electronic-circuit/25",
-    ],
+    ]
+    jsonRecipes: [
+        {
+            name: "rotary-kiln-cement"
+            localizedName: "Cement"
+            craftTime: 180
+            input: {
+                items: ["project-b-limestone/12", "coal/3"]
+                power: 4
+            }
+            output: {
+                items: ["project-b-cement/7"]
+            }
+            craftEffect: "ventSteam"
+            alwaysUnlocked: true
+        }
+        {
+            name: "rotary-kiln-cement-2"
+            localizedName: "Cement"
+            craftTime: 180
+            input: {
+                items: ["project-b-limestone/12"]
+                liquids: ["project-b-heavy-oil/0.1"]
+                power: 4
+            }
+            output: {
+                items: ["project-b-cement/7"]
+            }
+            craftEffect: "ventSteam"
+            alwaysUnlocked: true
+        }
+        {
+            name: "rotary-kiln-cement-3"
+            localizedName: "Cement"
+            craftTime: 180
+            input: {
+                items: ["project-b-limestone/12"]
+                liquids: ["project-b-gasoline/0.2"]
+                power: 4
+            }
+            output: {
+                items: ["project-b-cement/7"]
+            }
+            craftEffect: "ventSteam"
+            alwaysUnlocked: true
+        }
+        {
+            name: "rotary-kiln-cement-4"
+            localizedName: "Cement"
+            craftTime: 180
+            input: {
+                items: ["project-b-limestone/12"]
+                liquids: ["project-b-lpg-gas/0.3"]
+                power: 4
+            }
+            output: {
+                items: ["project-b-cement/7"]
+            }
+            craftEffect: "ventSteam"
+            alwaysUnlocked: true
+        }
+        {
+            name: "rotary-kiln-cement-5"
+            localizedName: "Cement"
+            craftTime: 180
+            input: {
+                items: ["project-b-limestone/12"]
+                liquids: ["project-b-natural-gas/0.4"]
+                power: 4
+            }
+            output: {
+                items: ["project-b-cement/7"]
+            }
+            craftEffect: "ventSteam"
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["copper/30", "clay-brick/60", "cadmium/50", "graphite/30", "lead/100", "electric-engine/4", "electronic-circuit/25"]
 }

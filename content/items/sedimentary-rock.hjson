@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Sedimentary Rock",
-	description": ".",
 	cost: 3.0,
 	color: "deae66"
 }

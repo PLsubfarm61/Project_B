@@ -1,267 +1,271 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Nuclear Assembler",
-
-    size: 3,
-    health: 900,
-
-    menu: "Simple",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Nuclear Assembler"
+    category: "crafting"
+    size: 3
+    health: 900
+    itemCapacity: 30
+    jsonRecipes: [
         {
+            name: "nuclear-assembler-control-rod"
+            localizedName: "Control Rod"
+            craftTime: 90
             input: {
-items: [
-                    "project-b-silver/6",
-                    "project-b-cadmium/3" 
-                ],
-"power": 5
-},
-            output: "project-b-control-rod/1",
-            craftTime: 90 
-        },
-        {
-            input: {
-items: [
-                "lead/4",
-                "project-b-enriched-uranium/5"
-            ],
-"power": 5
-},
-            output: "project-b-uranium-fuel-rod/1",
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "lead/4",
-                "project-b-plutonium/5"
-            ],
-"power": 5
-},
-            output: "project-b-plutonium-fuel-rod/1",
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "lead/4",
-                "project-b-polonium/5"
-            ],
-"power": 5
-},
-            output: "project-b-polonium-fuel-rod/1",
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "lead/4",
-                "project-b-mox-fuel/5"
-            ],
-"power": 5
-},
-            output: "project-b-mox-fuel-rod/1",
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "lead/4",
-                "thorium/6"
-            ],
-"power": 5
-},
-            output: "project-b-fbr-thorium-rod/1",
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "lead/4",
-                "project-b-depleted-uranium/6"
-            ],
-"power": 5
-},
-            output: "project-b-fbr-depleted-uranium-rod/1",
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "lead/4",
-                "project-b-fbr-fuel/5"
-            ],
-"power": 5
-},
-            output: "project-b-fbr-fuel-rod/1",
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "lead/4",
-                "project-b-enriched-fbr-fuel/5"
-            ],
-"power": 5
-},
-            output: "project-b-fbr-enriched-fuel-rod/1",
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "lead/4",
-                "project-b-polonium/5"
-                "thorium/5"
-            ],
-"power": 5
-},
-            output: "project-b-tp-rod/1",
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "project-b-depleted-uranium-fuel-rod/3",
-            ],
-"power": 5
-},
-            output:{
-items: [
-                "project-b-depleted-uranium/13",
-                "project-b-fission-product/1"
-            ],
-            },
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "project-b-depleted-plutonium-fuel-rod/3",
-            ],
-"power": 5
-},
-            output:{
-items: [
-                "project-b-depleted-plutonium/13",
-                "project-b-fission-product/1"
-            ],
-            },
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "project-b-fbr-enriched-uranium-rod/1"
-            ],
-"power": 5
-},
-            output: "project-b-enriched-uranium/6",
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "project-b-fbr-plutonium-rod/1"
-            ],
-"power": 5
-},
-            output: "project-b-plutonium/6",
-            craftTime: 180 
-        },
-        {
-            input: {
-items: [
-                "project-b-depleted-plutonium-fuel-rod/4",
-            ],
-"power": 5
-},
+                items: ["project-b-silver/6", "project-b-cadmium/3"]
+                power: 5
+            }
             output: {
-"items": [
-                "project-b-depleted-nuclear-fuel-waste/3",
-],
-},
-            craftTime: 90 
-        },
+                items: ["project-b-control-rod/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "nuclear-assembler-uranium-fuel-rod"
+            localizedName: "Uranium Fuel Rod"
+            craftTime: 180
             input: {
-items: [
-                "project-b-depleted-uranium-fuel-rod/4",
-            ],
-"power": 5
-},
+                items: ["lead/4", "project-b-enriched-uranium/5"]
+                power: 5
+            }
             output: {
-"items": [
-                "project-b-depleted-nuclear-fuel-waste/3",
-],
-},
-            craftTime: 90 
-        },
+                items: ["project-b-uranium-fuel-rod/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "nuclear-assembler-plutonium-fuel-rod"
+            localizedName: "Plutonium Fuel Rod"
+            craftTime: 180
             input: {
-items: [
-                "project-b-depleted-mox-fuel-rod/4",
-            ],
-"power": 5
-},
+                items: ["lead/4", "project-b-plutonium/5"]
+                power: 5
+            }
             output: {
-"items": [
-                "project-b-depleted-nuclear-fuel-waste/3",
-],
-},
-            craftTime: 90 
-        },
+                items: ["project-b-plutonium-fuel-rod/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "nuclear-assembler-polonium-fuel-rod"
+            localizedName: "Polonium Fuel Rod"
+            craftTime: 180
             input: {
-items: [
-                "project-b-depleted-polonium-fuel-rod/4",
-            ],
-"power": 5
-},
+                items: ["lead/4", "project-b-polonium/5"]
+                power: 5
+            }
             output: {
-"items": [
-                "project-b-depleted-nuclear-fuel-waste/3",
-],
-},
-            craftTime: 90 
-        },
+                items: ["project-b-polonium-fuel-rod/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "nuclear-assembler-mox-fuel-rod"
+            localizedName: "MOX Fuel Rod"
+            craftTime: 180
             input: {
-items: [
-                "project-b-depleted-nuclear-fuel-waste/5",
-            ],
-"power": 5
-},
+                items: ["lead/4", "project-b-mox-fuel/5"]
+                power: 5
+            }
             output: {
-"items": [
-                "project-b-nuclear-waste/5",
-],
-},
-            craftTime: 90 
-        },
+                items: ["project-b-mox-fuel-rod/1"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "nuclear-assembler-fbr-thorium-rod"
+            localizedName: "[FBR] Thorium Rod"
+            craftTime: 180
             input: {
-items: [
-                "project-b-fission-product/5",
-            ],
-"power": 5
-},
+                items: ["lead/4", "thorium/6"]
+                power: 5
+            }
             output: {
-"items": [
-                "project-b-nuclear-waste/5",
-],
-},
-            craftTime: 90 
-        },
-    ],
-
-    requirements: [
-        "cadmium/80",
-        "silver/100",
-        "concrete-brick/50",
-        "advanced-electronic-circuit/30",
-        "processor/2",
-        "electric-engine/6",
-        "metaglass/30",
-    ],
+                items: ["project-b-fbr-thorium-rod/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-fbr-depleleted-uranium-rod"
+            localizedName: "[FBR] Depleleted Uranium Rod"
+            craftTime: 180
+            input: {
+                items: ["lead/4", "project-b-depleted-uranium/6"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-fbr-depleted-uranium-rod/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-fbr-fuel-rod"
+            localizedName: "[FBR] Fuel Rod"
+            craftTime: 180
+            input: {
+                items: ["lead/4", "project-b-fbr-fuel/5"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-fbr-fuel-rod/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-fbr-enriched-fuel-rod"
+            localizedName: "[FBR] Enriched Fuel Rod"
+            craftTime: 180
+            input: {
+                items: ["lead/4", "project-b-enriched-fbr-fuel/5"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-fbr-enriched-fuel-rod/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-tp-rod"
+            localizedName: "TP Rod"
+            craftTime: 180
+            input: {
+                items: ["lead/4", "project-b-polonium/5", "thorium/5"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-tp-rod/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-depleted-uranium"
+            localizedName: "Depleted Uranium"
+            craftTime: 180
+            input: {
+                items: ["project-b-depleted-uranium-fuel-rod/3"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-depleted-uranium/13", "project-b-fission-product/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-depleted-plutonium"
+            localizedName: "Depleted Plutonium"
+            craftTime: 180
+            input: {
+                items: ["project-b-depleted-plutonium-fuel-rod/3"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-depleted-plutonium/13", "project-b-fission-product/1"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-enriched-uranium"
+            localizedName: "Enriched Uranium"
+            craftTime: 180
+            input: {
+                items: ["project-b-fbr-enriched-uranium-rod/1"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-enriched-uranium/6"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-plutonium"
+            localizedName: "Plutonium"
+            craftTime: 180
+            input: {
+                items: ["project-b-fbr-plutonium-rod/1"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-plutonium/6"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-depleted-nuclear-fuel-waste"
+            localizedName: "Depleted Nuclear Fuel Waste"
+            craftTime: 90
+            input: {
+                items: ["project-b-depleted-plutonium-fuel-rod/4"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-depleted-nuclear-fuel-waste/3"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-depleted-nuclear-fuel-waste-2"
+            localizedName: "Depleted Nuclear Fuel Waste"
+            craftTime: 90
+            input: {
+                items: ["project-b-depleted-uranium-fuel-rod/4"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-depleted-nuclear-fuel-waste/3"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-depleted-nuclear-fuel-waste-3"
+            localizedName: "Depleted Nuclear Fuel Waste"
+            craftTime: 90
+            input: {
+                items: ["project-b-depleted-mox-fuel-rod/4"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-depleted-nuclear-fuel-waste/3"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-depleted-nuclear-fuel-waste-4"
+            localizedName: "Depleted Nuclear Fuel Waste"
+            craftTime: 90
+            input: {
+                items: ["project-b-depleted-polonium-fuel-rod/4"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-depleted-nuclear-fuel-waste/3"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-nuclear-waste"
+            localizedName: "Nuclear Waste"
+            craftTime: 90
+            input: {
+                items: ["project-b-depleted-nuclear-fuel-waste/5"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-nuclear-waste/5"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-assembler-nuclear-waste-2"
+            localizedName: "Nuclear Waste"
+            craftTime: 90
+            input: {
+                items: ["project-b-fission-product/5"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-nuclear-waste/5"]
+            }
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["cadmium/80", "silver/100", "concrete-brick/50", "advanced-electronic-circuit/30", "processor/2", "electric-engine/6", "metaglass/30"]
 }

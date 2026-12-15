@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "[FBR] Depleted Fuel Rod",
-	description": ".",
 	cost: 3.0,
 	color: "7736d3"
 }

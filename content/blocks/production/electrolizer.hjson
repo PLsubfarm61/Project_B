@@ -1,65 +1,56 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Electrolizer",
-    updateEffect: "hitLancer",
-    rotate: true,
-    rotateDraw: false,
-    fluidOutputDirections: [1,2,3,4],
-
-    size: 4,
-    health: 900,
-
-    menu: "Detailed",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Electrolizer"
+    category: "crafting"
+    size: 4
+    health: 900
+    liquidCapacity: 30
+    rotate: true
+    liquidOutputDirections: [1, 2, 3, 0]
+    jsonRecipes: [
         {
+            name: "electrolizer-oxygen"
+            localizedName: "Oxygen"
+            craftTime: 100
             input: {
-"fluids": [
-            "water/0.6"
-],
-"power": 6
-            },
-            output: [
-                "project-b-oxygen/0.6",
-                "project-b-hydrogen2/0.6",
-            ],
-            craftTime: 100 
-        },
+                liquids: ["water/0.6"]
+                power: 6
+            }
+            output: {
+                liquids: ["project-b-oxygen/0.6", "project-b-hydrogen2/0.6"]
+            }
+            updateEffect: "hitLancer"
+            alwaysUnlocked: true
+        }
         {
+            name: "electrolizer-clorine"
+            localizedName: "Clorine"
+            craftTime: 100
             input: {
-"fluids": [
-            "project-b-brine/0.5"
-],
-"power": 6
-            },
-            output: [
-                "project-b-chlorine/0.4",
-                "project-b-liquid-sodium/0.4",
-            ],
-            craftTime: 100 
-        },
+                liquids: ["project-b-brine/0.5"]
+                power: 6
+            }
+            output: {
+                liquids: ["project-b-chlorine/0.4", "project-b-liquid-sodium/0.4"]
+            }
+            updateEffect: "hitLancer"
+            alwaysUnlocked: true
+        }
         {
+            name: "electrolizer-hyprykspium"
+            localizedName: "Hyprykspium"
+            craftTime: 100
             input: {
-"items": [
-            "project-b-hypronite/2"
-],
-"fluids": [
-            "project-b-hixybutkspium-acid/0.3"
-],
-"power": 6
-            },
-            output: "project-b-hyprykspium/1",
-            craftTime: 100 
-        },
-
-    ],
-
-    requirements: [
-        "lead/100",
-        "clay-brick/50",
-        "cadmium/50",
-        "graphite/100",
-        "metaglass/150",
-        "advanced-electronic-circuit/5",
-    ],
+                items: ["project-b-hypronite/2"]
+                liquids: ["project-b-hixybutkspium-acid/0.3"]
+                power: 6
+            }
+            output: {
+                items: ["project-b-hyprykspium/1"]
+            }
+            updateEffect: "hitLancer"
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["lead/100", "clay-brick/50", "cadmium/50", "graphite/100", "metaglass/150", "advanced-electronic-circuit/5"]
 }

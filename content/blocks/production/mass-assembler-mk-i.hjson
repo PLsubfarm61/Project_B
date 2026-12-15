@@ -1,137 +1,130 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Mass Assembler MK I",
-
-    size: 3,
-    health: 900,
-
-    menu: "Simple",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Mass Assembler MK I"
+    category: "crafting"
+    size: 3
+    health: 900
+    itemCapacity: 40
+    jsonRecipes: [
         {
+            name: "mass-assembler-mk-i-electro-magnet"
+            localizedName: "Electro Magnet"
+            craftTime: 80
             input: {
-"items": [
-                "copper/6",
-                "project-b-silver/4",
-                "lead/2",
-]
-"power": 5
+                items: ["copper/6", "project-b-silver/4", "lead/2"]
+                power: 5
             }
-            output: "project-b-electro-magnet/2",
-            craftTime: 80 
-        },
-        {
-            input: {
-"items": [
-                "copper/6",
-                "project-b-magnetite/2",
-                "lead/4",
-]
-"power": 5
+            output: {
+                items: ["project-b-electro-magnet/2"]
             }
-            output: "project-b-alternator/2",
-            craftTime: 190 
-        },
+            alwaysUnlocked: true
+        }
         {
+            name: "mass-assembler-mk-i-alternator"
+            localizedName: "Alternator"
+            craftTime: 190
             input: {
-"items": [
-                "project-b-silver/6",
-                "lead/2",
-                "project-b-cadmium/2",
-]
-"power": 5
+                items: ["copper/6", "project-b-magnetite/2", "lead/4"]
+                power: 5
             }
-            output: "project-b-engine/2",
-            craftTime: 140 
-        },
-        {
-            input: {
-"items": [
-                "project-b-magnetite/4",
-                "project-b-electro-magnet/2",
-                "project-b-silver/6",
-],
-"fluids": [
-                "project-b-lubricant/0.2",
-],
-"power": 5
+            output: {
+                items: ["project-b-alternator/2"]
             }
-            output: "project-b-electric-engine/2",
-            craftTime: 190 
-        },
+            alwaysUnlocked: true
+        }
         {
+            name: "mass-assembler-mk-i-engine"
+            localizedName: "Engine"
+            craftTime: 140
             input: {
-"items": [
-                "project-b-cadmium/6",
-                "silicon/2",
-                "project-b-engine/2",
-                "project-b-silver/4",
-                "project-b-micro-chip/4",
-],
-"fluids": [
-                "project-b-lubricant/0.2",
-],
-"power": 5
+                items: ["project-b-silver/6", "lead/2", "project-b-cadmium/2"]
+                power: 5
             }
-            output: "project-b-jet-turbine/2",
-            craftTime: 260 
-        },
+            output: {
+                items: ["project-b-engine/2"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "mass-assembler-mk-i-electric-engine"
+            localizedName: "Electric Engine"
+            craftTime: 190
             input: {
-"items": [
-                "lead/8",
-                "metaglass/2",
-],
-"power": 5
-            },
-            output: "project-b-barrel/2",
-            craftTime: 60 
-        },
+                items: ["project-b-magnetite/4", "project-b-electro-magnet/2", "project-b-silver/6"]
+                liquids: ["project-b-lubricant/0.2"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-electric-engine/2"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "mass-assembler-mk-i-jet-turbine"
+            localizedName: "Jet Turbine"
+            craftTime: 260
             input: {
-"items": [
-                "project-b-cadmium/2",
-                "project-b-silver/4",
-                "graphite/6",
-],
-"power": 5
-            },
-            output: "project-b-graphite-electrode/2",
-            craftTime: 180 
-        },
+                items: ["project-b-cadmium/6", "silicon/2", "project-b-engine/2", "project-b-silver/4", "project-b-micro-chip/4"]
+                liquids: ["project-b-lubricant/0.2"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-jet-turbine/2"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "mass-assembler-mk-i-barrel"
+            localizedName: "Barrel"
+            craftTime: 60
             input: {
-"items": [
-                "metaglass/10",
-                "lead/10",
-                "project-b-cadmium/10",
-],
-"power": 5
-            },
-            output: "project-b-mining-pipe/2",
-            craftTime: 260 
-        },
+                items: ["lead/8", "metaglass/2"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-barrel/2"]
+            }
+            alwaysUnlocked: true
+        }
         {
+            name: "mass-assembler-mk-i-graphite-electrode"
+            localizedName: "Graphite Electrode"
+            craftTime: 180
             input: {
-"items": [
-                "coal/20",
-                "phase-fabric/8",
-                "project-b-plastic/10",
-],
-"power": 5
-            },
-            output: "project-b-heat-shield/2",
-            craftTime: 260 
-        },
-    ],
-
-    requirements: [
-        "silver/30",
-        "lead/150",
-        "concrete-brick/150",
-        "electric-engine/10",
-        "electronic-circuit/15",
-        "advanced-electronic-circuit/12",
-        "copper/80"
-    ],
+                items: ["project-b-cadmium/2", "project-b-silver/4", "graphite/6"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-graphite-electrode/2"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "mass-assembler-mk-i-mining-pipe"
+            localizedName: "Mining Pipe"
+            craftTime: 260
+            input: {
+                items: ["metaglass/10", "lead/10", "project-b-cadmium/10"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-mining-pipe/2"]
+            }
+            alwaysUnlocked: true
+        }
+        {
+            name: "mass-assembler-mk-i-heat-shield"
+            localizedName: "Heat Shield"
+            craftTime: 260
+            input: {
+                items: ["coal/20", "phase-fabric/8", "project-b-plastic/10"]
+                power: 5
+            }
+            output: {
+                items: ["project-b-heat-shield/2"]
+            }
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["silver/30", "lead/150", "concrete-brick/150", "electric-engine/10", "electronic-circuit/15", "advanced-electronic-circuit/12", "copper/80"]
 }

@@ -1,61 +1,42 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Nuclear Kiln",
-    craftEffect: "drillSteam",
-
-    size: 5,
-    health: 240,
-
-    menu: "Detailed",
-    recipes: [
-{
-input: {
-"items": [
-                "project-b-clay/135",
-                "project-b-gravel/54",
-                "project-b-uranium-fuel-rod/1",
-],
-"fluids": [
-                "water/2.7",
-],
-"power": 5.5,
-            },
+    type: "MultiCrafter"
+    name: "Nuclear Kiln"
+    category: "crafting"
+    size: 5
+    health: 240
+    itemCapacity: 270
+    liquidCapacity: 110
+    jsonRecipes: [
+        {
+            name: "nuclear-kiln1-clay-brick"
+            localizedName: "Clay Brick"
+            craftTime: 150
+            input: {
+                items: ["project-b-clay/135", "project-b-gravel/54", "project-b-uranium-fuel-rod/1"]
+                liquids: ["water/2.7"]
+                power: 5.5
+            }
             output: {
-"items": [
-"project-b-clay-brick/54",
-"project-b-depleted-uranium-fuel-rod/1",
-],
-},
-            craftTime: 150 
-        },
-{
-input: {
-"items": [
-                "project-b-uranium-fuel-rod/1",
-],
-"fluids": [
-                "project-b-liquid-concrete/2.7",
-],
-"power": 5.5,
-            },
+                items: ["project-b-clay-brick/54", "project-b-depleted-uranium-fuel-rod/1"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
+        {
+            name: "nuclear-kiln1-concrete-brick"
+            localizedName: "Concrete Brick"
+            craftTime: 150
+            input: {
+                items: ["project-b-uranium-fuel-rod/1"]
+                liquids: ["project-b-liquid-concrete/2.7"]
+                power: 5.5
+            }
             output: {
-"items": [
-"project-b-concrete-brick/81",
-"project-b-depleted-uranium-fuel-rod/1",
-],
-},
-            craftTime: 150 
-        },
-],
-
-    requirements: [
-        "alloy/150",
-        "cadmium/100",
-        "electric-engine/5",
-        "processor/1",
-        "advanced-electronic-circuit/10",
-        "control-rod/10",
-        "concrete-brick/100",
-    ],
+                items: ["project-b-concrete-brick/81", "project-b-depleted-uranium-fuel-rod/1"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["alloy/150", "cadmium/100", "electric-engine/5", "processor/1", "advanced-electronic-circuit/10", "control-rod/10", "concrete-brick/100"]
 }

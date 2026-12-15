@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Duralumin",
-	description": ".",
 	cost: 3.0,
 	color: "a16570"
 }

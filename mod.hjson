@@ -8,7 +8,7 @@ description:
 [[]green]=============|DESCRIPTION|============
 [[]lightgray]I'm making the biggest mod for mindustry. If you like mod, please leave a [[]yellow]star [[]lightgray]on [[]purple]github.
 [[]green]=================|INFO|=================
-[[]white]Mod need "[[]#42a5f5]MultiCrafter Lib[[]white]" to work.
+[[]white]Mod needs "[[]#42a5f5]MultiCrafter[[]white]" (by JojoFR1) and Mindustry v8 build 160+ to work.
 [[]green]===============|DISCORD|===============
   [[]navy]Discord [[]white]link - 
  [[]blue]https://discord.gg/7SSAupjxeD
@@ -20,6 +20,6 @@ description:
 [[]green]========================================
 '''
 version: "0"
-dependencies: ["multi-crafter"]
-minGameVersion: 136
+dependencies: ["multicrafter"]
+minGameVersion: 160
 }

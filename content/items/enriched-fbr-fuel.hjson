@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Enriched FBR Fuel",
-	description": ".",
 	cost: 3.0,
 	color: "cc1920"
 }

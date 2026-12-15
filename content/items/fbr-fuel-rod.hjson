@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "[FBR] Fuel Rod",
-	description": ".",
 	cost: 3.0,
 	color: "4d96ce"
 }

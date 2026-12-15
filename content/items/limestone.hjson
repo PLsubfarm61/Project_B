@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Limestone",
-	description": ".",
 	cost: 3.0,
 	color: "fde8c8"
 }

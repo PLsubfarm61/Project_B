@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Powerful Electronic Circuit",
-	description": ".",
 	cost: 3.0,
 	color: "a16570"
 }

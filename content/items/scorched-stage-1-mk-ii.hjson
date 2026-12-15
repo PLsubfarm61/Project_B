@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Scorched Stage 1 MK II",
-	description": ".",
 	cost: 3.0,
 	color: "999999"
 }

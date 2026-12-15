@@ -1,57 +1,63 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "power",
-    name: "Cooling Tower",
-    craftEffect: "drillSteam",
-    hasLiquids: "true",
-
-    size: 5,
-    health: 900,
-
-    menu: Transform",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Cooling Tower"
+    category: "power"
+    size: 5
+    health: 900
+    liquidCapacity: 20
+    jsonRecipes: [
         {
+            name: "cooling-tower-water"
+            localizedName: "Water"
+            craftTime: 100
             input: {
-"fluids": [
-                "project-b-steam-su/0.4",
-],
-            },
-            output: "water/0.2",
-            craftTime: 100 
-        },
+                liquids: ["project-b-steam-su/0.4"]
+            }
+            output: {
+                liquids: ["water/0.2"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
         {
+            name: "cooling-tower-water-2"
+            localizedName: "Water"
+            craftTime: 100
             input: {
-"fluids": [
-                "project-b-steam-hi/0.4",
-],
-            },
-            output: "water/0.2",
-            craftTime: 100 
-        },
+                liquids: ["project-b-steam-hi/0.4"]
+            }
+            output: {
+                liquids: ["water/0.2"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
         {
+            name: "cooling-tower-water-3"
+            localizedName: "Water"
+            craftTime: 100
             input: {
-"fluids": [
-                "project-b-steam-lo/0.4",
-],
-            },
-            output: "water/0.2",
-            craftTime: 100 
-        },
+                liquids: ["project-b-steam-lo/0.4"]
+            }
+            output: {
+                liquids: ["water/0.2"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
         {
+            name: "cooling-tower-water-4"
+            localizedName: "Water"
+            craftTime: 100
             input: {
-"fluids": [
-                "project-b-steam/0.4",
-],
-            },
-            output: "water/0.2",
-            craftTime: 100 
-        },
-    ],
-
-    requirements: [
-        "concrete-brick/100",
-        "silver/30",
-        "metaglass/20",
-        "graphite/100",
-    ],
+                liquids: ["project-b-steam/0.4"]
+            }
+            output: {
+                liquids: ["water/0.2"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["concrete-brick/100", "silver/30", "metaglass/20", "graphite/100"]
 }

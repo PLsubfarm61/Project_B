@@ -1,51 +1,34 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "effect",
-    name: "Hadron Colider",
-
-    size: 16,
-    health: 900,
-
-    menu: "Detailed",
-    recipes: [
-        {
-            input: {
-"items": [
-                "project-b-magnetite/6",
-                "project-b-polonium/4",
-                "project-b-radliton/3",
-],
-"power": 80,
-            },
-            output: { 
-"items": [
-                "project-b-wymritlium/2",
-                "project-b-nuclear-waste/12",
-],
-},
-            craftTime: 360 
-        },
-    ],
-
+    type: "MultiCrafter"
+    name: "Hadron Colider"
+    category: "effect"
+    size: 16
+    health: 900
+    itemCapacity: 25
     drawer: [
         {
             type: "DrawDefault"
-        },
+        }
         {
-            type: "DrawRegion",
-            suffix: "-rotator",
+            type: "DrawRegion"
+            suffix: "-rotator"
             rotateSpeed: 1.5
-        },
+        }
     ]
-
-    requirements: [
-        "alloy/2000",
-        "duralumin/50",
-        "concrete-brick/3000",
-        "metaglass/1000",
-        "electro-magnet/1500",
-        "cadmium/350",
-        "electric-engine/150",
-        "processor/150",
-    ],
+    jsonRecipes: [
+        {
+            name: "hadron-colider-wymritlium"
+            localizedName: "Wymritlium"
+            craftTime: 360
+            input: {
+                items: ["project-b-magnetite/6", "project-b-polonium/4", "project-b-radliton/3"]
+                power: 80
+            }
+            output: {
+                items: ["project-b-wymritlium/2", "project-b-nuclear-waste/12"]
+            }
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["alloy/2000", "duralumin/50", "concrete-brick/3000", "metaglass/1000", "electro-magnet/1500", "cadmium/350", "electric-engine/150", "processor/150"]
 }

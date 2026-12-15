@@ -1,124 +1,92 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Enrichement Centrifuge",
-    itemCapacity: "50",
-
-    size: 4,
-    health: 900,
-
-    menu: "detailed",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Enrichement Centrifuge"
+    category: "crafting"
+    size: 4
+    health: 900
+    liquidCapacity: 20
+    itemCapacity: 50
+    drawer: {
+        type: "DrawRecipe"
+    }
+    jsonRecipes: [
         {
+            name: "enrichement-centrifuge-enriched-uranium"
+            localizedName: "Enriched Uranium"
+            craftTime: 600
             input: {
-"fluids": [
-                "project-b-sulfur-acid/0.1",
-],
-"items": [
-                "project-b-raw-uranium/7"
-],
-"power": 3.5
-},
-            output: [ 
-                "project-b-enriched-uranium/3",
-],
-            craftTime: 600 
-        },
+                items: ["project-b-raw-uranium/7"]
+                liquids: ["project-b-sulfur-acid/0.1"]
+                power: 3.5
+            }
+            output: {
+                items: ["project-b-enriched-uranium/3"]
+            }
+            alwaysUnlocked: true
+            drawer: {
+                type: "DrawMulti"
+                drawers: [
+                    {
+                        type: "DrawRegion"
+                        suffix: "-1"
+                    }
+                ]
+            }
+        }
         {
+            name: "enrichement-centrifuge-enriched-uranium-2"
+            localizedName: "Enriched Uranium"
+            craftTime: 1200
             input: {
-"fluids": [
-                "project-b-sulfur-acid/0.3",
-],
-"items": [
-                "project-b-raw-uranium/25"
-],
-"power": 3.5
-},
-            output: [ 
-                "project-b-enriched-uranium/17",
-                "project-b-polonium/2",
-],
-            craftTime: 1200 
-        },
+                items: ["project-b-raw-uranium/25"]
+                liquids: ["project-b-sulfur-acid/0.3"]
+                power: 3.5
+            }
+            output: {
+                items: ["project-b-enriched-uranium/17", "project-b-polonium/2"]
+            }
+            alwaysUnlocked: true
+            drawer: {
+                type: "DrawRegion"
+                suffix: "-2"
+            }
+        }
         {
+            name: "enrichement-centrifuge-hixybutkspium-acid"
+            localizedName: "Hixybutkspium Acid"
+            craftTime: 360
             input: {
-"fluids": [
-                "project-b-liquid-hydrogen/0.3",
-                "project-b-butylene/0.2",
-],
-"items": [
-                "project-b-wymritlium/2"
-],
-"power": 3.5
-},
-            output: [ 
-                "project-b-hixybutkspium-acid/0.4",
-],
-            craftTime: 360 
-        },
+                items: ["project-b-wymritlium/2"]
+                liquids: ["project-b-liquid-hydrogen/0.3", "project-b-butylene/0.2"]
+                power: 3.5
+            }
+            output: {
+                liquids: ["project-b-hixybutkspium-acid/0.4"]
+            }
+            alwaysUnlocked: true
+            drawer: {
+                type: "DrawRegion"
+                suffix: "-3"
+            }
+        }
         {
+            name: "enrichement-centrifuge-enriched-fbr-fuel"
+            localizedName: "Enriched FBR Fuel"
+            craftTime: 600
             input: {
-"fluids": [
-                "project-b-sulfur-acid/0.1",
-],
-"items": [
-                "project-b-fbr-fuel/5",
-                "project-b-neptunium/2",
-],
-"power": 3.5
-},
-            output: [ 
-                "project-b-enriched-fbr-fuel/3",
-],
-            craftTime: 600 
-        },
-],
-
-
-
-
-drawer: {
-  type: multicraft.DrawRecipe
-  defaultDrawer: 0 // an index used for generating the icon of this crafter. 
-  drawers: [
-    // for recipe 0
-    { 
-    type: DrawMulti
-    drawers: [
-      {
-          type: DrawRegion
-          suffix: -1
-      }
+                items: ["project-b-fbr-fuel/5", "project-b-neptunium/2"]
+                liquids: ["project-b-sulfur-acid/0.1"]
+                power: 3.5
+            }
+            output: {
+                items: ["project-b-enriched-fbr-fuel/3"]
+            }
+            alwaysUnlocked: true
+            drawer: {
+                type: "DrawRegion"
+                suffix: "-4"
+            }
+        }
     ]
-    }
-    // for recipe 1
-    { 
-      type: DrawRegion
-      suffix: -2
-    }
-    // for recipe 2
-    { 
-      type: DrawRegion
-      suffix: -3
-    }
-    // for recipe 3
-    { 
-      type: DrawRegion
-      suffix: -4
-    }
-  ]
-}
-
-    requirements: [
-
-        "silver/100",
-        "graphite/70",
-        "electric-engine/10",
-        "metaglass/100",
-        "concrete-brick/70",
-        "processor/1",
-        "copper/40",
-        "advanced-electronic-circuit/15",
-        "cadmium/100",
-    ],
+    requirements: ["silver/100", "graphite/70", "electric-engine/10", "metaglass/100", "concrete-brick/70", "processor/1", "copper/40", "advanced-electronic-circuit/15", "cadmium/100"]
 }

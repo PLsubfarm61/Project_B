@@ -5,7 +5,6 @@
     size: 3,
     health: 900,
     powerProduction: 2,
-    itemDuration: 120,
 
     drawer: [
         {

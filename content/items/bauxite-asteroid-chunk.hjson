@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Bauxite Asteroid Chunk",
-	description": ".",
 	cost: 3.0,
 	color: "deae66"
 }

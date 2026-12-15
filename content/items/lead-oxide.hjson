@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Lead Oxide",
-	description": ".",
 	cost: 3.0,
 	color: "cbc1e0"
 }

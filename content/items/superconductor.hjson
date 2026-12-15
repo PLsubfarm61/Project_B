@@ -1,7 +1,5 @@
 {
-	type: "material",
 	name: "Superconductor",
-	description": ".",
 	cost: 3.0,
 	color: "555555"
 }

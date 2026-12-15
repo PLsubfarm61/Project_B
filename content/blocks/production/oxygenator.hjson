@@ -1,83 +1,95 @@
 {
-    type: "multicraft.MultiCrafter",
-    category: "crafting",
-    name: "Oxygenator",
-    craftEffect: "drillSteam",
-
-    size: 3,
-    health: 900,
-
-    menu: "Simple",
-    recipes: [
+    type: "MultiCrafter"
+    name: "Oxygenator"
+    category: "crafting"
+    size: 3
+    health: 900
+    liquidCapacity: 30
+    jsonRecipes: [
         {
+            name: "oxygenator-gold-oxide"
+            localizedName: "Gold Oxide"
+            craftTime: 100
             input: {
-"items": [
-                "project-b-gold/4",
-],
-"power": 4
-            },
-            output: "project-b-gold-oxide/4",
-            craftTime: 100 
-        },
+                items: ["project-b-gold/4"]
+                power: 4
+            }
+            output: {
+                items: ["project-b-gold-oxide/4"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
         {
+            name: "oxygenator-uranium-oxide"
+            localizedName: "Uranium Oxide"
+            craftTime: 100
             input: {
-"items": [
-                "project-b-raw-uranium/4"
-]
-"power": 4
-            },
-            output: "project-b-uranium-oxide/4",
-            craftTime: 100 
-        },
+                items: ["project-b-raw-uranium/4"]
+                power: 4
+            }
+            output: {
+                items: ["project-b-uranium-oxide/4"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
         {
+            name: "oxygenator-lead-oxide"
+            localizedName: "Lead Oxide"
+            craftTime: 100
             input: {
-"items": [
-                "lead/4"
-]
-"power": 4
-            },
-            output: "project-b-lead-oxide/4",
-            craftTime: 100 
-        },
+                items: ["lead/4"]
+                power: 4
+            }
+            output: {
+                items: ["project-b-lead-oxide/4"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
         {
+            name: "oxygenator-depleted-uranium-oxide"
+            localizedName: "Depleted Uranium Oxide"
+            craftTime: 100
             input: {
-"items": [
-                "project-b-depleted-uranium/4"
-]
-"power": 4
-            },
-            output: "project-b-depleted-uranium-oxide/4",
-            craftTime: 100 
-        },
+                items: ["project-b-depleted-uranium/4"]
+                power: 4
+            }
+            output: {
+                items: ["project-b-depleted-uranium-oxide/4"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
         {
+            name: "oxygenator-depleted-plutonium-oxide"
+            localizedName: "Depleted Plutonium Oxide"
+            craftTime: 100
             input: {
-"items": [
-                "project-b-depleted-plutonium/4"
-]
-"power": 4
-            },
-            output: "project-b-depleted-plutonium-oxide/4",
-            craftTime: 100 
-        },
+                items: ["project-b-depleted-plutonium/4"]
+                power: 4
+            }
+            output: {
+                items: ["project-b-depleted-plutonium-oxide/4"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
         {
+            name: "oxygenator-carbon-dioxide"
+            localizedName: "Carbon Dioxide"
+            craftTime: 100
             input: {
-"items": [
-                "coal/4"
-]
-"power": 4
-            },
-            output: "project-b-carbon-dioxide/0.6",
-            craftTime: 100 
-        },
-
-    ],
-
-    requirements: [
-        "lead/40",
-        "silver/50",
-        "clay-brick/50",
-        "metaglass/20",
-        "electronic-circuit/2",
-        "copper/50"
-    ],
+                items: ["coal/4"]
+                power: 4
+            }
+            output: {
+                liquids: ["project-b-carbon-dioxide/0.6"]
+            }
+            craftEffect: "drillSteam"
+            alwaysUnlocked: true
+        }
+    ]
+    requirements: ["lead/40", "silver/50", "clay-brick/50", "metaglass/20", "electronic-circuit/2", "copper/50"]
 }
